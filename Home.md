@@ -17,4 +17,15 @@
 <a target="_blank" href="https://66tvzyg.vip/index.html" rel="nofollow">
 <font color="#0000FF">请使用谷歌浏览器>&nbsp;&nbsp;</font></a>
 <a href="https://66tvzyg.vip/index.html" target="_blank" rel="nofollow">
-<font color="#FF0000">❤大吉大利❤</font></a>
+<font color="#FF0000">❤大吉大利❤</font></a><br>
+
+<a href="https://jiandanav.cc/index.html" target="_blank" rel="nofollow">
+<font color="#FF0000">jiandanav.cc</font></a>
+<a href="https://jiandanav.xyz/index.html" target="_blank" rel="nofollow">
+<font color="#FF0000">jiandanav.xyz</font></a>
+<a href="https://jiandanav.vip/index.html" target="_blank" rel="nofollow">
+<font color="#FF0000">jiandanav.vip</font></a>
+
+
+
+记住这个邮箱 <font color="#FF0000">ghzav88@gmail.com</font></a><br>
