@@ -19,6 +19,7 @@
 <a href="https://66tvzyg.vip/index.html" target="_blank" rel="nofollow">
 <font color="#FF0000">❤大吉大利❤</font></a><br>
 <br>
+以上网站内容不同，任君观赏
 <br>
 移动网会屏蔽网站，请使用电信或者联通线路
 <br>
