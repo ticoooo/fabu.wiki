@@ -18,7 +18,6 @@
 <font color="#0000FF">请使用谷歌浏览器>&nbsp;&nbsp;</font></a>
 <a href="https://66tvzyg.vip/index.html" target="_blank" rel="nofollow">
 <font color="#FF0000">❤大吉大利❤</font></a><br>
-<br>
 以上网站内容不同，任君观赏
 <br>
 <br>
