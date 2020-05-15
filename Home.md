@@ -20,6 +20,9 @@
 <font color="#FF0000">❤大吉大利❤</font></a><br>
 <br>
 <br>
+移动网会屏蔽网站，请使用电信或者联通线路
+<br>
+<br>
 请截图记好最新发布页：<br>
 <a href="https://jiandanav.cc/index.html" target="_blank" rel="nofollow">
 <font color="#FF0000">jiandanav.cc</font></a><br>
